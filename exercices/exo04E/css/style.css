@@ -1,0 +1,15 @@
+.filtres {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+#catalogue {
+  padding: 10px;
+  border: 1px solid #ccc;
+  min-height: 1.5em;
+}
+
+#compteur {
+  font-style: italic;
+}

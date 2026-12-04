@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercice 4E - Le catalogue (correction)</title>
+    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>Partie E : Le catalogue</h1>
+
+    <div class="filtres">
+      <button id="btn-stock">En stock</button>
+      <button id="btn-moins-50">Moins de 50 €</button>
+      <button id="btn-audio">Audio</button>
+    </div>
+
+    <!-- [BONUS] Recherche par nom -->
+    <div class="filtres">
+      <input type="text" id="recherche" placeholder="Nom du produit..." />
+      <button id="btn-rechercher">Rechercher</button>
+    </div>
+
+    <!-- [BONUS] Prix maximum -->
+    <div class="filtres">
+      <input type="number" id="prix-max" placeholder="Prix maximum" />
+      <button id="btn-filtrer">Filtrer</button>
+    </div>
+
+    <div id="catalogue"></div>
+    <p id="compteur"></p>
+  </body>
+</html>

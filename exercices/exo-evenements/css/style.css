@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 20px;
+}
+
+#recherche {
+  padding: 6px;
+  width: 250px;
+}
+
+#pokedex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.carte {
+  width: 130px;
+  padding: 10px;
+  border: 3px solid #999;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.carte p {
+  margin: 4px 0;
+}
+
+.carte .nom {
+  font-weight: bold;
+}
+
+.carte .niveau {
+  min-height: 1.2em;
+  color: #555;
+}
+
+/* Pokémon déjà dans l'équipe : carte grisée */
+.carte.choisi {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+#equipe li {
+  cursor: pointer;
+}
+
+#tri {
+  margin-left: 10px;
+}
+
+/* [BONUS] Une couleur de bordure par type */
+.carte.feu { border-color: orangered; }
+.carte.eau { border-color: dodgerblue; }
+.carte.plante { border-color: green; }
+.carte.électrique { border-color: gold; }
+.carte.psy { border-color: purple; }
+.carte.normal { border-color: tan; }

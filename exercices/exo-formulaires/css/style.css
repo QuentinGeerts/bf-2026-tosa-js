@@ -1,0 +1,66 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+}
+
+form > label {
+  display: flex;
+  flex-direction: column;
+}
+
+fieldset label {
+  display: block;
+}
+
+/* Sans cette règle, le display: flex ci-dessus l'emporterait sur l'attribut hidden */
+[hidden] {
+  display: none !important;
+}
+
+input,
+select,
+textarea {
+  padding: 5px;
+  border: 2px solid #ccc;
+}
+
+/* États de validation */
+.valide {
+  border-color: green;
+}
+
+.invalide {
+  border-color: red;
+}
+
+.erreur {
+  color: red;
+  font-size: 0.85rem;
+}
+
+#prix-total {
+  font-weight: bold;
+}
+
+.commande {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  max-width: 400px;
+}
+
+.commande p {
+  margin: 3px 0;
+}

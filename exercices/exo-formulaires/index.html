@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Les formulaires - La pizzeria Da Mario (correction)</title>
+    <script src="js/script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <h1>🍕 La pizzeria « Da Mario »</h1>
+
+    <!-- novalidate : on désactive la validation du navigateur pour faire la nôtre en JavaScript -->
+    <form id="form-commande" novalidate>
+      <label for="nom">
+        Nom :
+        <input type="text" name="nom" id="nom" />
+        <span class="erreur" id="erreur-nom"></span>
+      </label>
+
+      <label for="telephone">
+        Téléphone :
+        <input type="tel" name="telephone" id="telephone" />
+        <span class="erreur" id="erreur-telephone"></span>
+      </label>
+
+      <fieldset>
+        <legend>Taille</legend>
+        <!-- Le prix est dans "value", le texte à afficher dans "data-nom" -->
+        <label><input type="radio" name="taille" value="8" data-nom="Small" /> Small (8 €)</label>
+        <label><input type="radio" name="taille" value="10" data-nom="Medium" checked /> Medium (10 €)</label>
+        <label><input type="radio" name="taille" value="13" data-nom="Large" /> Large (13 €)</label>
+      </fieldset>
+
+      <label for="pizza">
+        Pizza :
+        <select name="pizza" id="pizza">
+          <option value="">-- Choisir --</option>
+          <option value="Margherita">Margherita</option>
+          <option value="Regina">Regina</option>
+          <option value="4 Fromages">4 Fromages</option>
+          <option value="Végétarienne">Végétarienne</option>
+        </select>
+        <span class="erreur" id="erreur-pizza"></span>
+      </label>
+
+      <fieldset>
+        <legend>Suppléments (1,50 € chacun)</legend>
+        <label><input type="checkbox" name="supplement" value="1.5" data-nom="Olives" /> Olives</label>
+        <label><input type="checkbox" name="supplement" value="1.5" data-nom="Champignons" /> Champignons</label>
+        <label><input type="checkbox" name="supplement" value="1.5" data-nom="Jambon" /> Jambon</label>
+        <label><input type="checkbox" name="supplement" value="1.5" data-nom="Extra fromage" /> Extra fromage</label>
+      </fieldset>
+
+      <label for="quantite">
+        Quantité :
+        <input type="number" name="quantite" id="quantite" value="1" />
+        <span class="erreur" id="erreur-quantite"></span>
+      </label>
+
+      <label for="remarque">
+        Remarque :
+        <textarea name="remarque" id="remarque" rows="3" maxlength="80"></textarea>
+        <span id="compteur-remarque">0 / 80</span>
+      </label>
+
+      <!-- [BONUS] Livraison -->
+      <label for="livraison">
+        <input type="checkbox" name="livraison" id="livraison" />
+        Livraison (+3 €)
+      </label>
+
+      <label for="adresse" id="bloc-adresse" hidden>
+        Adresse :
+        <input type="text" name="adresse" id="adresse" />
+        <span class="erreur" id="erreur-adresse"></span>
+      </label>
+
+      <p id="prix-total">Total : 10.00 €</p>
+
+      <div>
+        <button type="submit">Commander</button>
+        <button type="reset">Annuler</button>
+      </div>
+    </form>
+
+    <h2>Commandes</h2>
+    <!-- [BONUS] Compteur des commandes -->
+    <p id="compteur-commandes">0 commande(s) - 0.00 € au total</p>
+    <div id="commandes"></div>
+  </body>
+</html>
