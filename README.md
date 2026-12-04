@@ -110,8 +110,8 @@ Les énoncés se trouvent dans [`exercices/exercices.md`](./exercices/exercices.
 | [`exo02A`](./exercices/exo02A) · [`exo02B`](./exercices/exo02B) · [`exo02C`](./exercices/exo02C) | 2. Entrées / sorties : parties A, B et C |
 | [`exo04A`](./exercices/exo04A) · [`exo04B`](./exercices/exo04B) | 4. Les fonctions : parties A et B |
 | [`exo05A`](./exercices/exo05A) | Les tableaux : exercices 1 à 5 |
-| [`correction-30-octobre`](./exercices/correction-30-octobre) | Self-study du 30 octobre : page interactive simple |
-| [`correction-2-novembre`](./exercices/correction-2-novembre) | Self-study du 2 novembre : liste de tâches (partie 1) |
+| [`correction-30-octobre`](./exercices/correction-30-octobre) | Self-study du 30 octobre : liste de tâches (partie 1) |
+| [`correction-2-novembre`](./exercices/correction-2-novembre) | Self-study du 2 novembre : page interactive simple |
 <!-- /auto:corrections -->
 
 <!-- auto:lancer -->
