@@ -108,8 +108,14 @@ Les énoncés se trouvent dans [`exercices/exercices.md`](./exercices/exercices.
 |---|---|
 | [`exo01`](./exercices/exo01) | 1. Les variables |
 | [`exo02A`](./exercices/exo02A) · [`exo02B`](./exercices/exo02B) · [`exo02C`](./exercices/exo02C) | 2. Entrées / sorties : parties A, B et C |
+| [`exo03A`](./exercices/exo03A) | 3. Les opérateurs : année bissextile |
 | [`exo04A`](./exercices/exo04A) · [`exo04B`](./exercices/exo04B) | 4. Les fonctions : parties A et B |
+| [`exo04C`](./exercices/exo04C) · [`exo04D`](./exercices/exo04D) · [`exo04E`](./exercices/exo04E) | 4. Les fonctions : callbacks, calculatrice, catalogue (avec bonus) |
 | [`exo05A`](./exercices/exo05A) | Les tableaux : exercices 1 à 5 |
+| [`exo05B`](./exercices/exo05B) · [`exo05C`](./exercices/exo05C) | Les tableaux : exercices 6 à 9, exercice 10 (bonus) |
+| [`exo-evenements`](./exercices/exo-evenements) | Les événements : *Mon équipe Pokémon* (avec bonus) |
+| [`exo-formulaires`](./exercices/exo-formulaires) | Les formulaires : *La pizzeria « Da Mario »* (avec bonus) |
+| [`exo-pizzeria-async-correction`](./exercices/exo-pizzeria-async-correction) | L'asynchrone : *Pizzeria Async* (avec bonus) |
 | [`correction-30-octobre`](./exercices/correction-30-octobre) | Self-study du 30 octobre : liste de tâches (partie 1) |
 | [`correction-2-novembre`](./exercices/correction-2-novembre) | Self-study du 2 novembre : page interactive simple |
 <!-- /auto:corrections -->
