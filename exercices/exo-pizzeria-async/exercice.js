@@ -2,9 +2,9 @@
    PIZZERIA ASYNC — SQUELETTE D'EXERCICE
    =========================================================================
    Lis attentivement chaque TODO et remplis les blocs correspondants.
-   Garde le README.md ouvert à côté pour la consigne complète.
+   La consigne complète est dans les commentaires de ce fichier.
 
-   Tu peux t'aider du dossier parent (01-, 02-, ..., 10-) pour réviser
+   Tu peux t'aider de la démo demonstrations/asynchronicite pour réviser
    les concepts au besoin.
    ========================================================================= */
 

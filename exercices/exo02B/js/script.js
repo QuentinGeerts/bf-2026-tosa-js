@@ -6,7 +6,7 @@
   2. Afficher `Bienvenue Invité !` (avec le pseudo saisi) dans un `h1` de la page
 */
 
-let pseudo = prompt("Entrez  votre pseudo :", "Invité");
+let pseudo = prompt("Entrez votre pseudo :", "Invité");
 
 const greeting = document.getElementById("greeting");
 // console.log('greeting :>> ', greeting);

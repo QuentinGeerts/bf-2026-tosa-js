@@ -30,9 +30,9 @@ btnAdd.addEventListener("click", () => {
 
   // Créer le bouton de suppression
   const btnDelete = document.createElement("button");
-  btnDelete.textContent = "hello";
+  btnDelete.textContent = "Supprimer";
   btnDelete.addEventListener("click", () => {
-    // li.remove();
+    li.remove();
   })
   li.append(btnDelete);
 
