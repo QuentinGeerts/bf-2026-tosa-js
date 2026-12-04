@@ -23,7 +23,7 @@ for (const title of titles) {
 }
 
 // 1.3.  Récupération par le nom d'une balise
-// Méthode: document.getELementsByTagName(tagName: string): HTMLCollectionOf<Element>
+// Méthode: document.getElementsByTagName(tagName: string): HTMLCollectionOf<Element>
 const paragraphes = document.getElementsByTagName("p");
 console.log('paragraphes :>> ', paragraphes);
 
@@ -53,12 +53,12 @@ const btnCustom = document.createElement("button");
 const pCustom = document.createElement("p");
 
 btnCustom.textContent = "Clique sur moi";
-pCustom.textContent = "Ceci est un paragraphe généré par Javascript";
+pCustom.textContent = "Ceci est un paragraphe généré par JavaScript";
 
 pCustom.id = "p-custom";
 pCustom.title = "Paragraphe custom";
 
-// pCustom.class = "p"; // ❌ class est un mot réservé en Javascript
+// pCustom.class = "p"; // ❌ class est un mot réservé en JavaScript
 // pCustom.className = "p"; // 💩
 // pCustom.className = "m-10"; // 💩
 // pCustom.className = "p m-10 p-10"; // 💩
@@ -132,5 +132,5 @@ for (const element of divInsertion.children) {
   // itérer sur chaque enfant d'un parent
 }
 
-// 💡 Vider l'HTML d'un page
+// 💡 Vider le HTML d'une page
 divInsertion.textContent = "";

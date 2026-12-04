@@ -35,7 +35,7 @@ console.log(`${4} == '${'4'}' → ${4 == '4'} `); // true
 console.log(`${4} === '${'4'}' → ${4 === '4'} `); // false
 
 // 2.2. Différence (!= / !==)
-// → == : permet de vérifier la valeur uniquement
+// → != : permet de vérifier la valeur uniquement
 console.log(`${4} != ${4} → ${4 != 4} `); // false
 console.log(`${4} != '${'4'}' → ${4 != '4'} `); // false
 
@@ -85,7 +85,7 @@ console.log(`${true} || ${false} → ${true || false}`); // true
 console.log(`${false} || ${true} → ${false || true}`); // true
 console.log(`${true} || ${true} → ${true || true}`); // true
 
-// 3.2. XOR [eXclusive OR] (^)
+// 3.3. XOR [eXclusive OR] (^)
 // L'un mais pas l'autre !
 // → retourne une valeur numérique (0, 1) 
 //    → reconvertir (en prenant l'inverse de l'inverse)
@@ -96,7 +96,7 @@ console.log(`${true} ^ ${false} → ${!!(true ^ false)}`); // true
 console.log(`${false} ^ ${true} → ${!!(false ^ true)}`); // true
 console.log(`${true} ^ ${true} → ${!!(true ^ true)}`); // false
 
-// 3.3. Négation [inverse] (!)
+// 3.4. Négation [inverse] (!)
 console.log(`!true → ${!true}`); // false
 console.log(`!false → ${!false}`); // true
 
@@ -116,7 +116,7 @@ console.log(`!false → ${!false}`); // true
 
 // --- Fin d'exemple
 
-// 3.4. Prioriété des booléens
+// 3.5. Priorité des booléens
 
 // Se lire de la gauche vers la droite
 console.log(`${true} && ${true} && ${false} → ${true && true && false}`);
@@ -148,7 +148,7 @@ let c = 5;
 console.log('c :>> ', c);
 
 // 5.1. Pré-incrémentation (pré = avant)
-// a. Incrémentation la valeur
+// a. Incrémenter la valeur
 // b. Affecter la valeur
 
 let d = ++c; // c: 6 | d: 6
@@ -164,7 +164,7 @@ console.log('c :>> ', c);
 console.log('e :>> ', e);
 
 // 5.3. Pré-décrémentation (pré = avant)
-// a. Décrémentation la valeur
+// a. Décrémenter la valeur
 // b. Affecter la valeur
 
 let f = --c; // c: 6 | f: 6

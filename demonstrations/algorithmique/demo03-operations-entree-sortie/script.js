@@ -1,5 +1,5 @@
 /*
-  Chapître 3 - Les opérations d'entrée et sortie
+  Chapitre 3 - Les opérations d'entrée et sortie
 */
 
 // 1. Les sorties
@@ -19,7 +19,7 @@ console.log(prenom);
 console.log("Ceci", "est", "un", "texte");
 
 // On peut concaténer
-// Fusioner des valeurs ensemble pour ne former qu'une seule valeur
+// Fusionner des valeurs ensemble pour ne former qu'une seule valeur
 // Opérateur de concaténation: +
 console.log("Tu t'appelles " + prenom);
 
@@ -30,24 +30,24 @@ console.warn("Ceci est un avertissement.");
 console.error("Ceci est une erreur.");
 
 
-// 1.2.  La boite de dialogue
+// 1.2.  La boîte de dialogue
 // Méthode: alert()
 
-// alert("Ceci est une boite de dialogue.");
+// alert("Ceci est une boîte de dialogue.");
 // alert("Tu t'appelles " + nomComplet);
 
 // 1.3.  Au travers du DOM
 
 const outputDiv = document.getElementById("output");
-outputDiv.textContent = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le Javascript</button>`; // ♥
+outputDiv.textContent = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le JavaScript</button>`; // ♥
 
-outputDiv.innerHTML = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le Javascript</button>`; // Attention faille XSS (cyber-sécurité)
+outputDiv.innerHTML = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le JavaScript</button>`; // Attention faille XSS (cyber-sécurité)
 
-outputDiv.innerText = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le Javascript</button>`; 
+outputDiv.innerText = `<button onclick='alert("Je t ai hacké hehe!")'>Remplis depuis le JavaScript</button>`; 
 
 // 2. Les entrées
 
-// 2.1. La boite de dialogue
+// 2.1. La boîte de dialogue
 // Méthode: prompt(message?: any, default?: any): string
 // Méthode: confirm(message?: any): boolean
 

@@ -88,7 +88,7 @@ window.addEventListener("DOMContentLoaded", () => {
 
   window.addEventListener("copy", (e) => {
     e.preventDefault();
-    console.log("Tu as voulu copié:",
+    console.log("Tu as voulu copier:",
       window.getSelection().toString()
     );
   });

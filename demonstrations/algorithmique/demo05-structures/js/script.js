@@ -16,7 +16,7 @@
     // bloc d'instructions
   }
   else {
-    // bloc d'instrucitons
+    // bloc d'instructions
   }
 */
 
@@ -30,7 +30,7 @@ if (true) {
 if (false) {
   // Jamais exécuté
 } else {
-  console.log("Execution du else");
+  console.log("Exécution du else");
 }
 
 // D'autres conditions à vérifier
@@ -133,7 +133,7 @@ switch (jour) {
 // Exemple 
 
 while (false) {
-  // jamais rentrer dans la boucle
+  // on n'entre jamais dans la boucle
 }
 
 // while (true) { ... }  // ATTENTION boucle infinie
@@ -172,7 +172,7 @@ do {
 
 /* --- Syntaxe
   for ( initialisation ; condition d'arrêt ; modification ) {
-    // bloc d'instrutionc
+    // bloc d'instructions
   }
 */
 
@@ -234,7 +234,7 @@ for (const prop in personne) {
   console.log("prop:", prop, "value:", personne[prop]);
 }
 
-// Pour une chaine de caracètres, la clef est un index
+// Pour une chaîne de caractères, la clef est un index
 for(const index in word) {
   console.log("index:", index, "value:", word[index]);
 }
@@ -282,7 +282,7 @@ tab1.forEach((_, index) => {
 });
 
 
-// 2.7. Mot-clefs "break" / "continue"
+// 2.7. Mots-clefs "break" / "continue"
 
 /*
   - break:

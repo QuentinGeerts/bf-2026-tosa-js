@@ -46,7 +46,7 @@ window.addEventListener("DOMContentLoaded", () => {
     const ageValide = validerAge();
     const passwordValide = validerPassword();
 
-    if(!pseudoValide || !emailValide || !ageValide || !passwordValide) return; // garde fou
+    if(!pseudoValide || !emailValide || !ageValide || !passwordValide) return; // garde-fou
 
     // Récupération des données
     const inscrit = recupererValeurs();
@@ -174,7 +174,7 @@ window.addEventListener("DOMContentLoaded", () => {
     titre.textContent = `${inscrit.pseudo} (${inscrit.age} ans)`;
 
     const details = carte.appendChild(document.createElement("p"));
-    details.textContent = `${inscrit.formation || "Aucune foration"} - ${inscrit.niveau}`; 
+    details.textContent = `${inscrit.formation || "Aucune formation"} - ${inscrit.niveau}`; 
 
     const contact = carte.appendChild(document.createElement("p"));
     contact.textContent = inscrit.email;
@@ -209,8 +209,11 @@ window.addEventListener("DOMContentLoaded", () => {
   function validerPassword() {
     const valeur = password.value;
 
-    if (!verifierRegex(valeur)) afficherErreur(password);
+    // Toujours appeler verifierRegex : il met à jour les messages sous le champ
+    const regexValide = verifierRegex(valeur);
+
     if (valeur === "") return afficherErreur(password, "Le mot de passe est requis.");
+    if (!regexValide) return afficherErreur(password);
 
     return afficherValide(password);
   }
@@ -232,10 +235,10 @@ window.addEventListener("DOMContentLoaded", () => {
     if (!aMinuscule) erreurMinuscule.textContent = "1 minuscule manquante";
     else erreurMinuscule.textContent = "";
 
-    if (!aChiffre) erreurChiffre.textContent = "1 chiffre manquante";
+    if (!aChiffre) erreurChiffre.textContent = "1 chiffre manquant";
     else erreurChiffre.textContent = "";
 
-    if (!aCaractere) erreurCaractere.textContent = "1 caractere manquante";
+    if (!aCaractere) erreurCaractere.textContent = "1 caractère manquant";
     else erreurCaractere.textContent = "";
 
     if (!aMajuscule || !aMinuscule || !aChiffre || !aCaractere) return false;

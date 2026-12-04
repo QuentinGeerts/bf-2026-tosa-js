@@ -26,9 +26,9 @@ console.log("monTableau1.length :>> ", monTableau1.length); // 0
 console.log("monTableau3.length :>> ", monTableau3.length); // 5
 console.log("monTableau5.length :>> ", monTableau5.length); // 3
 
-// 4.  Accéder à une élément dans le tableau
+// 4.  Accéder à un élément dans le tableau
 // Opérateur d'indexation : []
-// Index commence à 0 et terminé à taille - 1
+// Index commence à 0 et se termine à taille - 1
 // Accès en lecture et en écriture
 
 // 4.1. Lecture (récupérer la donnée)
@@ -36,13 +36,13 @@ console.log("monTableau3[0] :>> ", monTableau3[0]); // Sophie
 console.log("monTableau3[1] :>> ", monTableau3[1]); // Zenabou
 console.log("monTableau3[2] :>> ", monTableau3[2]); // Azrael
 console.log("monTableau3[3] :>> ", monTableau3[3]); // Kazem
-console.log("monTableau3[4] :>> ", monTableau3[4]); // Zinedinne
+console.log("monTableau3[4] :>> ", monTableau3[4]); // Zineddine
 
 // 4.2. Écriture (modifier la donnée)
 monTableau3[0] = "Siham";
 console.log("monTableau3 :>> ", monTableau3);
 
-// 5.  Le typage et le nombre déléments sont égalements dynamique
+// 5.  Le typage et le nombre d'éléments sont également dynamiques
 
 monTableau5[0] = 42;
 console.log("monTableau5 :>> ", monTableau5);
@@ -82,7 +82,7 @@ console.log("platsSemaine.mercredi :>> ", platsSemaine.mercredi); // Utilisation
 console.log("platsSemaine.jeudi :>> ", platsSemaine.jeudi); // Utilisation comme un objet
 console.log("platsSemaine.vendredi :>> ", platsSemaine.vendredi); // Utilisation comme un objet
 
-// platsSemaine.0 // Attention ne fonction pas
+// platsSemaine.0 // Attention ne fonctionne pas
 
 // 7.  Static vs Instance
 
@@ -135,12 +135,12 @@ for(let i = 0; i < monTableau3.length; i++) {
 
 // 8.3.  Exemple avec les variantes de for
 console.warn("Exemple avec forin"); 
-for (const index in monTableau3) { // Parcourt des clefs
+for (const index in monTableau3) { // Parcours des clefs
   console.log('monTableau3[' + index + '] :>> ', monTableau3[index]);  
 }
 
 // <!> vous ne pouvez pas modifier la structure du tableau
-console.warn("Exemple avec forof"); // Parcourt des valeurs
+console.warn("Exemple avec forof"); // Parcours des valeurs
 for (const valeur of monTableau3) {
   console.log('valeur :>> ', valeur);
 }
@@ -229,7 +229,7 @@ console.log(t3);
 console.log(t4);
 console.log(t5);
 
-console.log(t3 == t4); // Même table (même référence mémoire)
+console.log(t3 == t4); // false : toSorted renvoie un nouveau tableau (autre référence mémoire)
 
 console.clear();
 
@@ -254,7 +254,7 @@ for (const valeur of values) {
   accumulateur = accumulateur + valeur;
 }
 
-const somme = values.reduce((accumulateur, valeur) => accumulateur + valeur, 1);
+const somme = values.reduce((accumulateur, valeur) => accumulateur + valeur, 0);
 console.log('somme :>> ', somme);
 
 // 9.7.  Transformer

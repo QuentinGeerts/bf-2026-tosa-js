@@ -7,7 +7,7 @@
 */
 
 /**
- * JSCode (documentation)
+ * JSDoc (documentation)
  */
 
 // 1.  Variables
@@ -19,7 +19,7 @@
 // - Nom (étiquette)
 // - Référence (adresse en mémoire)
 
-// Javascript est un langage au typage dynamique
+// JavaScript est un langage au typage dynamique
 // → La variable prend le type de la donnée automatiquement
 
 // 1.1.  Déclaration
@@ -28,13 +28,13 @@
 
 /*
   Règles: (obligatoire)
-  1. Accents et caractères spéciaux interdit
-    - Deux seuls caractères autorisés : _ $
+  1. Accents et caractères spéciaux interdits
+    - Seuls deux caractères autorisés : _ $
   2. Clair et concis
 
   Conventions d'écriture: (conseillé)
   - lowerCamelCase (♥) - variables, méthodes, ...
-  - UpperCamelCase - POO (programmation orienté objet), Classe, Typage
+  - UpperCamelCase - POO (programmation orientée objet), Classe, Typage
   - UPPER_CASE - constantes
   - "kebab-case" - json, clef/valeur tableau
   -----
@@ -46,7 +46,7 @@ let age;
 let caractere;
 
 // 1.2.  Affectation
-// Donner une valeur à une variable (placer une valeur dans la boite)
+// Donner une valeur à une variable (placer une valeur dans la boîte)
 // Syntaxe: nomVariable = valeur;
 
 motPasseHash = "8ef!Dz:=1948";

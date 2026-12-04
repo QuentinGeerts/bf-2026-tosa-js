@@ -70,7 +70,7 @@ btn.onclick = () => {
   console.log('p :>> ', p);
   console.log('button :>> ', button);
 
-  console.dir(button); // recommande pour voir les propriétés de l'objet
+  console.dir(button); // recommandé pour voir les propriétés de l'objet
 };
 
 // function fnA () {

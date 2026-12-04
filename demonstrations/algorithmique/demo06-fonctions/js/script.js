@@ -1,6 +1,6 @@
 /*
-  Chapître 06 - Les fonctions
-  Emplacement en mémoire qui stocke des lignes instructions que vous pouvez réutiliser à tout moment.
+  Chapitre 06 - Les fonctions
+  Emplacement en mémoire qui stocke des lignes d'instructions que vous pouvez réutiliser à tout moment.
 
   En fonction du retour:
   - fonction → retourne une valeur
@@ -15,7 +15,7 @@
             ↓
   Programmation fonctionnelle
             ↓
-  Programmation orienté objet
+  Programmation orientée objet
 */
 
 /* --- Syntaxe
@@ -147,7 +147,7 @@ function multiplication(nb1, nb2) {
 
   if (isNaN(a) || isNaN(b))
     throw new Error(
-      `Le paramètre nb1 ou nb2 doivent être des nombres. (a: ${nb1}, b: ${nb2})`,
+      `Les paramètres nb1 et nb2 doivent être des nombres. (a: ${nb1}, b: ${nb2})`,
     );
 
   return nb1 * nb2;
@@ -181,14 +181,14 @@ console.log("somme(50, 12, 12, 10):", somme(50, 12, 12, 10));
 // Passage par valeur → envoie une copie de la valeur (brute)
 // Passage par référence → envoie la référence (adresse mémoire) d'où est stocké la valeur
 
-// Type valeur: entier, réel, booléen
+// Type valeur: entier, réel, booléen, chaîne de caractères
 function passageParValeur(entier) {
   console.log("[passageParValeur] entier:", entier); // 0
   entier = 42;
   console.log("[passageParValeur] entier:", entier); // 42
 }
 
-// Type: string, objet, tableau
+// Type référence: objet, tableau
 function passageParReference(tab) {
   console.log("[passageParReference] tab:", tab[0]); // 0
   tab[0] = 42;
@@ -273,7 +273,7 @@ const fn = function (prenom) {
 
 fn("Quentin");
 
-// 12.  Fonctions flêchées
+// 12.  Fonctions fléchées
 // → "Raccourci" d'écriture des fonctions anonymes
 
 /* --- Syntaxe

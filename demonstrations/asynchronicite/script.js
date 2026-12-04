@@ -1,4 +1,4 @@
-// Outil commun : une promesse qui se résout après 'ms' milliseconds
+// Outil commun : une promesse qui se résout après 'ms' millisecondes
 function attendre (ms, value = `${ms} ms écoulées`) {
   return new Promise((resolve, reject) => {
     if (ms < 0) {
@@ -13,7 +13,7 @@ function attendre (ms, value = `${ms} ms écoulées`) {
 }
 
 // Étape 1: synchrone vs asynchrone
-// Javascript n'attend pas (non bloquant) : setTimeout programme la fonction pour plus tard,
+// JavaScript n'attend pas (non bloquant) : setTimeout programme la fonction pour plus tard,
 // et le code continue tout de suite
 function etape1 () {
   console.time("delai");
@@ -25,7 +25,7 @@ function etape1 () {
 
 // Étape 2 : avant les promesses, les callbacks imbriqués
 // Pour enchaîner 3 actions, on imbrique : c'est vite illisible ("callback hell")
-// et il faut gérer les erreurs à chaque niveua
+// et il faut gérer les erreurs à chaque niveau
 function etape2() {
   setTimeout(() => {
     console.log("1. Connexion");
@@ -58,7 +58,7 @@ function etape3() {
 // - .then() renvoie une nouvelle promesse : on peut enchaîner
 // - ce que le .then retourne est reçu par le .then suivant
 // - s'il retourne une promesse, le suivant attend qu'elle soit résolue
-// - Une erreur saute directmeent au .catch (les .then suivants sont ignorés)
+// - Une erreur saute directement au .catch (les .then suivants sont ignorés)
 // On va refaire l'étape 2 en version promesse
 function etape4 () {
   attendre(500, "Connexion")
@@ -68,7 +68,7 @@ function etape4 () {
     })
     .then(r => {
       console.log("2. ", r);
-      return "Affichage"; // simple valeur: transmite tout de suite
+      return "Affichage"; // simple valeur: transmise tout de suite
     })
     .then (r => {
       console.log("3. ", r);
@@ -93,13 +93,13 @@ async function etape5() {
     console.log("Erreur: ", error.message)
   }
 
-  const resultat = calculer(); // sans await : o nrécupère la promesse, pas la valeur
+  const resultat = calculer(); // sans await : on récupère la promesse, pas la valeur
   console.log("sans await:", resultat);
-  console.log("avait await:", await resultat);
+  console.log("avec await:", await resultat);
   resultat
     .then(valeur => console.log("Valeur obtenue:", valeur));
 
-  console.log("Valeur:", valeur); // Pas accès en dehors
+  // console.log("Valeur:", valeur); // ❌ ReferenceError : valeur n'existe que dans le .then()
 }
 
 async function calculer () {
@@ -109,7 +109,7 @@ async function calculer () {
 // Étape 6 : séquentiel vs parallèle
 // Deux await à la suite = l'un après l'autre (1s + 1s = 2s)
 // Promise.all() lance tout en même temps et attend que tout soit fini (1s)
-// Si un seule promesse échoue, Promise.all échoue
+// Si une seule promesse échoue, Promise.all échoue
 async function etape6() {
   // Séquentiel
   let debut = Date.now();
@@ -151,7 +151,7 @@ async function chargerUtilisateurs() {
 
   try {
     const response = await fetch(`${URL_API}/users`);
-    if (!response.ok) throw new Error ("Erreur HTTP ", response.status);
+    if (!response.ok) throw new Error(`Erreur HTTP ${response.status}`);
 
     const utilisateurs = await response.json();
     console.log('utilisateurs :>> ', utilisateurs);
@@ -195,7 +195,7 @@ const etapes = {
 document.querySelectorAll("[data-etape]").forEach((bouton) => {
   bouton.addEventListener("click", () => {
     console.clear();
-    console.log(`%cEtape: ${bouton.textContent}`, "font-weight: bold; font-size: 14px");
+    console.log(`%cÉtape : ${bouton.textContent}`, "font-weight: bold; font-size: 14px");
     etapes[bouton.dataset.etape]();
   });
 });
